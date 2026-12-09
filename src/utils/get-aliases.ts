@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { EXTENSIONS } from './constants'
+import { EXTENSIONS } from './constants.js'
 
 function makePathAbsolute(value: string) {
   return path.isAbsolute(value as string) ? value : path.resolve(process.cwd(), value as string)

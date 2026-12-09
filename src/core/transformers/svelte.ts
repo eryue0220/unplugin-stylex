@@ -1,5 +1,5 @@
-import type { UnpluginStylexTransformer } from '../../types'
-import { defaultTransformer } from './default'
+import type { UnpluginStylexTransformer } from '../../types.js'
+import { defaultTransformer } from './default.js'
 
 export const svelte: UnpluginStylexTransformer = async (context) => {
   const { inputCode, id, options } = context
