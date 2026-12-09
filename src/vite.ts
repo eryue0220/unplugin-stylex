@@ -6,8 +6,8 @@
 
 import type { VitePlugin } from 'unplugin'
 import { createVitePlugin } from 'unplugin'
-import { unpluginFactory } from './index'
-import type { UnpluginStylexInstance } from './types'
+import { unpluginFactory } from './index.js'
+import type { UnpluginStylexInstance } from './types.js'
 
 const vitePlugin: UnpluginStylexInstance<VitePlugin | VitePlugin[]> = createVitePlugin(unpluginFactory)
 

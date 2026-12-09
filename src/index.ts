@@ -11,10 +11,10 @@ import type { UnpluginFactory, UnpluginInstance } from 'unplugin'
 import { createUnplugin } from 'unplugin'
 import type { BuildOptions, ResolvedConfig } from 'vite'
 
-import { buildStylexRules } from './core/build'
-import { getOptions } from './core/options'
-import { transformers } from './core/transformers'
-import type { UnpluginStylexOptions } from './types'
+import { buildStylexRules } from './core/build.js'
+import { getOptions } from './core/options.js'
+import { transformers } from './core/transformers/index.js'
+import type { UnpluginStylexOptions } from './types.js'
 import {
   getStylexAssetFileName,
   getStylexPublicPath,
@@ -22,7 +22,7 @@ import {
   PLUGIN_NAME,
   STORE_KEY,
   stylexRulesStore,
-} from './utils'
+} from './utils/index.js'
 
 /**
  * The main unplugin factory.
@@ -196,6 +196,6 @@ export const unpluginFactory: UnpluginFactory<UnpluginStylexOptions | undefined>
 
 export const unplugin: UnpluginInstance<UnpluginStylexOptions | undefined, boolean> = createUnplugin(unpluginFactory)
 
-export * from './types'
+export * from './types.js'
 
 export default unplugin
