@@ -5,11 +5,11 @@
  */
 
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { buildStylexRules } from './core/build'
-import { getOptions } from './core/options'
-import type { UnpluginStylexOptions } from './types'
-import { getStylexAssetFileName, getStylexPublicPath, PLUGIN_NAME, STORE_KEY, stylexRulesStore } from './utils'
-import vitePlugin from './vite'
+import { buildStylexRules } from './core/build.js'
+import { getOptions } from './core/options.js'
+import type { UnpluginStylexOptions } from './types.js'
+import { getStylexAssetFileName, getStylexPublicPath, PLUGIN_NAME, STORE_KEY, stylexRulesStore } from './utils/index.js'
+import vitePlugin from './vite.js'
 
 type AstroConfigSetupContext = {
   config: {

@@ -6,8 +6,8 @@
 
 import type { EsbuildPlugin } from 'unplugin'
 import { createEsbuildPlugin } from 'unplugin'
-import { unpluginFactory } from './index'
-import type { UnpluginStylexInstance } from './types'
+import { unpluginFactory } from './index.js'
+import type { UnpluginStylexInstance } from './types.js'
 
 const esbuildPlugin: UnpluginStylexInstance<EsbuildPlugin | EsbuildPlugin[]> = createEsbuildPlugin(unpluginFactory)
 
