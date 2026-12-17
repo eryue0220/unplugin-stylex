@@ -6,15 +6,15 @@
     "build": "vue-tsc && vite build"
   },
   "dependencies": {
-    "@stylexjs/stylex": "^0.19.0",
-    "vue": "^3.5.42"
+    "@stylexjs/stylex": "^0.19.2",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.8",
-    "@vitejs/plugin-vue-jsx": "^5.1.6",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue-jsx": "^5.1.7",
     "typescript": "^6.0.3",
     "unplugin-stylex": "workspace:*",
-    "vite": "^8.3.0",
-    "vue-tsc": "^3.3.11"
+    "vite": "^8.4.4",
+    "vue-tsc": "^3.4.2"
   }
 }
