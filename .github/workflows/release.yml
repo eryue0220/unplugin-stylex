@@ -1,6 +1,7 @@
 name: Release
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -34,8 +35,6 @@ jobs:
           scope: eryue0220
           cache: "pnpm"
 
-      - name: Upgrade npm for OIDC support
-        run: npm install -g npm@latest
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
