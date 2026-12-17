@@ -1,7 +1,7 @@
-import type { UnpluginStylexTransformer } from '../../types'
-import { astro } from './astro'
-import { defaultTransformer } from './default'
-import { svelte } from './svelte'
+import type { UnpluginStylexTransformer } from '../../types.js'
+import { astro } from './astro.js'
+import { defaultTransformer } from './default.js'
+import { svelte } from './svelte.js'
 
 export const transformers: Record<string, UnpluginStylexTransformer> = {
   astro,
