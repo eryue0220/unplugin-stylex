@@ -6,8 +6,8 @@
 
 import type { WebpackPluginInstance } from 'unplugin'
 import { createWebpackPlugin } from 'unplugin'
-import { unpluginFactory } from './index'
-import type { UnpluginStylexInstance } from './types'
+import { unpluginFactory } from './index.js'
+import type { UnpluginStylexInstance } from './types.js'
 
 const webpackPlugin: UnpluginStylexInstance<WebpackPluginInstance> = createWebpackPlugin(unpluginFactory)
 

@@ -6,8 +6,8 @@
 
 import type { RolldownPlugin } from 'unplugin'
 import { createRolldownPlugin } from 'unplugin'
-import { unpluginFactory } from './index'
-import type { UnpluginStylexInstance } from './types'
+import { unpluginFactory } from './index.js'
+import type { UnpluginStylexInstance } from './types.js'
 
 // Todo(eryue0220): upgrade ts declaration
 const rolldownPlugin: UnpluginStylexInstance<RolldownPlugin | RolldownPlugin[]> = createRolldownPlugin(unpluginFactory)
