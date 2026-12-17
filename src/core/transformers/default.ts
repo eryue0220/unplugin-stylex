@@ -3,8 +3,8 @@ import { transformAsync } from '@babel/core'
 import jsxSyntaxPlugin from '@babel/plugin-syntax-jsx'
 import stylexBabelPlugin from '@stylexjs/babel-plugin'
 
-import type { UnpluginStylexTransformer } from '../../types'
-import { getSyntaxPlugins } from '../plugins'
+import type { UnpluginStylexTransformer } from '../../types.js'
+import { getSyntaxPlugins } from '../plugins.js'
 
 export const defaultTransformer: UnpluginStylexTransformer = async (context) => {
   const { inputCode, id, options } = context
