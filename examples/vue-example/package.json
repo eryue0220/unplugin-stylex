@@ -3,7 +3,7 @@
   "private": "true",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc && vite build"
+    "build": "vite build"
   },
   "dependencies": {
     "@stylexjs/stylex": "^0.19.2",
@@ -12,9 +12,8 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitejs/plugin-vue-jsx": "^5.1.7",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "unplugin-stylex": "workspace:*",
-    "vite": "^8.4.4",
-    "vue-tsc": "^3.4.2"
+    "vite": "^8.4.4"
   }
 }
