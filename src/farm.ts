@@ -6,8 +6,8 @@
 
 import type { UnpluginInstance } from 'unplugin'
 import { createFarmPlugin } from 'unplugin'
-import { unpluginFactory } from './index'
-import type { UnpluginStylexOptions } from './types'
+import { unpluginFactory } from './index.js'
+import type { UnpluginStylexOptions } from './types.js'
 
 const farmPlugin: UnpluginInstance<UnpluginStylexOptions | undefined>['farm'] = createFarmPlugin(unpluginFactory)
 
