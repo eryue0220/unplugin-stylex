@@ -18,6 +18,7 @@ vitest.config.ts
 /examples
 /node_modules
 /src
+/scripts
 /test
 /coverage
 /build
