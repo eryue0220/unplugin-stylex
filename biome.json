@@ -19,7 +19,7 @@
       "semicolons": "asNeeded"
     },
     "linter": {
-      "enabled": false
+      "enabled": true
     },
     "jsxRuntime": "reactClassic"
   },
@@ -42,9 +42,37 @@
     ]
   },
   "linter": {
-    "enabled": true
+    "enabled": true,
+    "rules": {
+      "correctness": {
+        "useImportExtensions": {
+          "level": "error",
+          "options": {
+            "forceJsExtensions": true
+          }
+        }
+      }
+    }
   },
   "overrides": [
+    {
+      "includes": ["**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}"],
+      "linter": {
+        "rules": {
+          "recommended": false
+        }
+      }
+    },
+    {
+      "includes": ["**", "!src/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "useImportExtensions": "off"
+          }
+        }
+      }
+    },
     {
       "includes": ["**/*.astro", "**/*.vue"],
       "linter": {
