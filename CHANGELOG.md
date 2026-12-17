@@ -1,5 +1,15 @@
 # unplugin-stylex
 
+## 0.6.4
+
+### Patch Changes
+
+- [#546](https://github.com/eryue0220/unplugin-stylex/pull/546) [`6a4bd6f`](https://github.com/eryue0220/unplugin-stylex/commit/6a4bd6f4b80390dff0e8a89a5bc9cfb3992bcfa0) Thanks [@eryue0220](https://github.com/eryue0220)! - Release v0.6.4:
+  
+  - Add explicit `.js` extensions to relative imports and ship CommonJS type declarations (`.d.cts`) for `require` export conditions so published types resolve cleanly under `moduleResolution: node16` / `nodenext` ([#543](https://github.com/eryue0220/unplugin-stylex/issues/543), [#544](https://github.com/eryue0220/unplugin-stylex/issues/544)).
+  - Add `virtual:stylex-css-url` virtual module support in the Vite plugin, switch to `configResolved`, fix `dev` option / `NODE_ENV` detection, and add TanStack Router / Start examples ([#530](https://github.com/eryue0220/unplugin-stylex/issues/530)).
+  - Update core dependencies (`@babel/core` v8, `@stylexjs/babel-plugin` `^0.19.2`, `unplugin` `^3.8.0`, `@rollup/pluginutils` `^5.6.1`) and workspace dependencies ([#545](https://github.com/eryue0220/unplugin-stylex/issues/545)).
+
 ## 0.6.3
 
 ### Patch Changes
