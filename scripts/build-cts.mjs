@@ -1,11 +1,15 @@
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, resolve } from "node:path";
 
 const distDir = resolve(import.meta.dirname, "..", "dist");
 
 // tsc only emits ESM `.d.ts`; the `require` export conditions need CJS `.d.cts`
 // whose relative specifiers point at other `.d.cts` files.
-const relativeSpecifier = /(\bfrom\s+|\bimport\s*\(\s*)(['"])(\.{1,2}\/[^'"]+)\.js\2/g;
+const relativeSpecifier = /(\bfrom\s+|\bimport\s*\(\s*|\bimport\s+)(['"])(\.{1,2}\/[^'"]+)\.js\2/g;
+
+// `unplugin` v3 is ESM-only; in `.d.cts` under `moduleResolution: node16`,
+// type-only imports from it require an explicit `resolution-mode` attribute.
+const esmOnlyTypeImport = /^(import\s+type\s+[^;]+?\bfrom\s+)(['"])(unplugin(?:\/[^'"]+)?)\2(\s*;?)$/gm;
 
 let count = 0;
 
@@ -20,12 +24,15 @@ for (const entry of readdirSync(distDir, { recursive: true, withFileTypes: true 
 
   const source = readFileSync(dtsPath, "utf8")
     .replace(relativeSpecifier, "$1$2$3.cjs$2")
-    .replace(/\/\/# sourceMappingURL=.*$/m, `//# sourceMappingURL=${dctsName}.map`);
+    .replace(esmOnlyTypeImport, "$1$2$3$2 with { 'resolution-mode': 'import' }$4")
+    .replace(/\/\/# sourceMappingURL=[^\r\n]*/, `//# sourceMappingURL=${dctsName}.map`);
   writeFileSync(resolve(entry.parentPath, dctsName), source);
 
-  const map = JSON.parse(readFileSync(mapPath, "utf8"));
-  map.file = basename(dctsName);
-  writeFileSync(resolve(entry.parentPath, `${dctsName}.map`), JSON.stringify(map));
+  if (existsSync(mapPath)) {
+    const map = JSON.parse(readFileSync(mapPath, "utf8"));
+    map.file = basename(dctsName);
+    writeFileSync(resolve(entry.parentPath, `${dctsName}.map`), JSON.stringify(map));
+  }
 
   count++;
 }
