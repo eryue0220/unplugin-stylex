@@ -1,5 +1,5 @@
 import type { Rule } from '@stylexjs/babel-plugin'
-import { PLUGIN_NAME } from './constants'
+import { PLUGIN_NAME } from './constants.js'
 
 export const STORE_KEY = `stylex-${PLUGIN_NAME}`
 
