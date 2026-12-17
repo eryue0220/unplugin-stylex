@@ -313,10 +313,13 @@ importers:
     devDependencies:
       '@rspack/cli':
         specifier: ^2.3.7
-        version: 2.3.7(@rspack/core@2.3.7(@swc/helpers@0.5.24))
+        version: 2.3.7(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@rspack/dev-server@2.2.3(@rspack/core@2.3.7(@swc/helpers@0.5.24)))
       '@rspack/core':
         specifier: ^2.3.7
         version: 2.3.7(@swc/helpers@0.5.24)
+      '@rspack/dev-server':
+        specifier: ^2.2.3
+        version: 2.2.3(@rspack/core@2.3.7(@swc/helpers@0.5.24))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -3466,6 +3469,25 @@ packages:
       '@module-federation/runtime-tools':
         optional: true
       '@swc/helpers':
+        optional: true
+
+  '@rspack/dev-middleware@2.0.6':
+    resolution: {integrity: sha512-Rcx7dlDZQ9ddUJGuutFvnSeAKl+ZOc1fnC3htibs8yew3zMD9VgvSUe4MAwEn94Gb390l5heA+s/j5KhoSG5MQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@rspack/core': ^2.0.0
+    peerDependenciesMeta:
+      '@rspack/core':
+        optional: true
+
+  '@rspack/dev-server@2.2.3':
+    resolution: {integrity: sha512-MGv34e1xJaTLUUNVMFv5t1jKAO91POds8Tr0dg65XEO7a3BT3Vyw4XqfQEV9JmwZSg/6kw0NzfcDZz+ZxtN/9Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@rspack/core': ^2.0.0
+      selfsigned: ^5.0.0
+    peerDependenciesMeta:
+      selfsigned:
         optional: true
 
   '@rspack/plugin-react-refresh@2.0.2':
@@ -10914,15 +10936,26 @@ snapshots:
       '@rspack/binding-win32-ia32-msvc': 2.3.7
       '@rspack/binding-win32-x64-msvc': 2.3.7
 
-  '@rspack/cli@2.3.7(@rspack/core@2.3.7(@swc/helpers@0.5.24))':
+  '@rspack/cli@2.3.7(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@rspack/dev-server@2.2.3(@rspack/core@2.3.7(@swc/helpers@0.5.24)))':
     dependencies:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
+    optionalDependencies:
+      '@rspack/dev-server': 2.2.3(@rspack/core@2.3.7(@swc/helpers@0.5.24))
 
   '@rspack/core@2.3.7(@swc/helpers@0.5.24)':
     dependencies:
       '@rspack/binding': 2.3.7
     optionalDependencies:
       '@swc/helpers': 0.5.24
+
+  '@rspack/dev-middleware@2.0.6(@rspack/core@2.3.7(@swc/helpers@0.5.24))':
+    optionalDependencies:
+      '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
+
+  '@rspack/dev-server@2.2.3(@rspack/core@2.3.7(@swc/helpers@0.5.24))':
+    dependencies:
+      '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
+      '@rspack/dev-middleware': 2.0.6(@rspack/core@2.3.7(@swc/helpers@0.5.24))
 
   '@rspack/plugin-react-refresh@2.0.2(@rspack/core@2.3.7(@swc/helpers@0.5.24))(react-refresh@0.19.0)':
     dependencies:
