@@ -6,8 +6,8 @@
 
 import type { RspackPluginInstance } from 'unplugin'
 import { createRspackPlugin } from 'unplugin'
-import { unpluginFactory } from './index'
-import type { UnpluginStylexInstance } from './types'
+import { unpluginFactory } from './index.js'
+import type { UnpluginStylexInstance } from './types.js'
 
 type RspackPluginType = UnpluginStylexInstance<RspackPluginInstance>
 
