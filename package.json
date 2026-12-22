@@ -157,7 +157,7 @@
     "@stylexjs/stylex": "0.x"
   },
   "dependencies": {
-    "@babel/core": "^8.1.8",
+    "@babel/core": "^8.1.9",
     "@babel/plugin-syntax-flow": "^8.1.5",
     "@babel/plugin-syntax-jsx": "^8.1.5",
     "@babel/plugin-syntax-typescript": "^8.1.5",
