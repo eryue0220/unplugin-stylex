@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.1",
-    "@vitejs/plugin-vue-jsx": "^5.1.7",
+    "@vitejs/plugin-vue-jsx": "^5.1.8",
     "typescript": "^7.0.2",
     "unplugin-stylex": "workspace:*",
     "vite": "^8.4.4"
