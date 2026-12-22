@@ -22,7 +22,7 @@ importers:
         version: 8.1.5(@babel/core@8.1.8)
       '@rollup/pluginutils':
         specifier: ^5.6.1
-        version: 5.6.1(rollup@4.71.1)
+        version: 5.6.1(rollup@5.0.4)
       '@stylexjs/babel-plugin':
         specifier: ^0.19.2
         version: 0.19.2
@@ -31,7 +31,7 @@ importers:
         version: 0.17.3
       unplugin:
         specifier: ^3.8.0
-        version: 3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.27.7)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.27.7)(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.27.7)(rolldown@1.5.1)(rollup@5.0.4)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.27.7)(lightningcss@1.33.0)(postcss@8.5.35))
     devDependencies:
       '@arethetypeswrong/cli':
         specifier: ^0.18.6
@@ -245,22 +245,22 @@ importers:
         version: 8.1.5(@babel/core@8.1.8)
       '@rollup/plugin-babel':
         specifier: ^7.2.1
-        version: 7.2.1(@babel/core@8.1.8)(@types/babel__core@7.20.5)(rollup@4.71.1)
+        version: 7.2.1(@babel/core@8.1.8)(@types/babel__core@7.20.5)(rollup@5.0.4)
       '@rollup/plugin-commonjs':
         specifier: ^29.1.2
-        version: 29.1.2(rollup@4.71.1)
+        version: 29.1.2(rollup@5.0.4)
       '@rollup/plugin-html':
         specifier: ^2.1.0
-        version: 2.1.0(rollup@4.71.1)
+        version: 2.1.0(rollup@5.0.4)
       '@rollup/plugin-node-resolve':
         specifier: ^16.1.0
-        version: 16.1.0(rollup@4.71.1)
+        version: 16.1.0(rollup@5.0.4)
       '@rollup/plugin-replace':
         specifier: ^6.1.0
-        version: 6.1.0(rollup@4.71.1)
+        version: 6.1.0(rollup@5.0.4)
       rollup:
-        specifier: ^4.71.1
-        version: 4.71.1
+        specifier: ^5.0.4
+        version: 5.0.4
       rollup-plugin-serve:
         specifier: ^3.0.2
         version: 3.0.2
@@ -369,7 +369,7 @@ importers:
     devDependencies:
       '@tanstack/router-plugin':
         specifier: ^1.170.1
-        version: 1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -399,7 +399,7 @@ importers:
         version: 1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-start':
         specifier: ^1.170.1
-        version: 1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -3234,8 +3234,18 @@ packages:
     cpu: [arm]
     os: [android]
 
+  '@rollup/rollup-android-arm-eabi@5.0.4':
+    resolution: {integrity: sha512-uv2wFPFqcaSyR0kpX/ibCsBN4X0UXT/3/P2RsQLOeLzZDMQOwaU/V6NEzCu6zQMJow+y+LK77FassW95n5d18w==}
+    cpu: [arm]
+    os: [android]
+
   '@rollup/rollup-android-arm64@4.71.1':
     resolution: {integrity: sha512-iKhyIycmVFTY0brmT7Ht/LzO4yUQQdKowWI7CXpjGXX4RmD7NpifO158LbEneDuOKVnjXCxbBahuNV/CG+oAdg==}
+    cpu: [arm64]
+    os: [android]
+
+  '@rollup/rollup-android-arm64@5.0.4':
+    resolution: {integrity: sha512-rbqObpGwBFweRjXYBoBATQLS094DAdGuqEoplBRP2JscQdMQD/mziqSL7TLDZ0KO6s2Wy50RLku7tWjxFwlqsA==}
     cpu: [arm64]
     os: [android]
 
@@ -3244,8 +3254,18 @@ packages:
     cpu: [x64]
     os: [android]
 
+  '@rollup/rollup-android-x64@5.0.4':
+    resolution: {integrity: sha512-qEn7YwE0ThDPMo6qzFYPUn5zcqso2YOe8cpdaAcSOEWPl1kvVdm4CgOnWliGI9kRy/QIX2exqypwdThZh2M/2g==}
+    cpu: [x64]
+    os: [android]
+
   '@rollup/rollup-darwin-arm64@4.71.1':
     resolution: {integrity: sha512-FHyAoBKingANmbD/b0Wjq9MxK4oy3x2j/0ewMthgyG06A44gb7h+BZIVw34hmSvlJdmjxYUWgHfqYSSzw6fqRQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@rollup/rollup-darwin-arm64@5.0.4':
+    resolution: {integrity: sha512-4BwizOLkQww0KCXCBVZ00wWt3KTBdppQmfF9A6mtbtIW19HzskyyLBXi91eLidQ053+mMDmgCJd48K6IwJK7Vw==}
     cpu: [arm64]
     os: [darwin]
 
@@ -3254,8 +3274,18 @@ packages:
     cpu: [x64]
     os: [darwin]
 
+  '@rollup/rollup-darwin-x64@5.0.4':
+    resolution: {integrity: sha512-lc0Ws+6MEdewL0sQYcywu5Y3Gi1cfWc9Ge40hnuejAFsopyha/ZYDxb1AD+HZ2mgT58PcJ5ktOLyarcHS78aIA==}
+    cpu: [x64]
+    os: [darwin]
+
   '@rollup/rollup-freebsd-arm64@4.71.1':
     resolution: {integrity: sha512-/xJZcBAzP+H60LJ4OjZDvsGUoPsDvGgLsabetXTxyiE7uyPSFEM58A0wCQVIWCBL3093xqQ3WQ+m0tVl4PvdrA==}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@rollup/rollup-freebsd-arm64@5.0.4':
+    resolution: {integrity: sha512-fdCe2sP9mHXVuEQ75rpqH2oEYynXlQVMCUqA4QMEcEGczuYP0lgy0YbYX0GBg8hunnL+rWaOZJK66TWc9rjkdQ==}
     cpu: [arm64]
     os: [freebsd]
 
@@ -3264,8 +3294,18 @@ packages:
     cpu: [x64]
     os: [freebsd]
 
+  '@rollup/rollup-freebsd-x64@5.0.4':
+    resolution: {integrity: sha512-1keq6AnuPYcQVeoAzejZiSJmEmATx6lukXizHlJnHj2LxcyIgIBLif/BZ8ZtyMDi5DP/8/nWgGHWfPOv/Kxq7Q==}
+    cpu: [x64]
+    os: [freebsd]
+
   '@rollup/rollup-linux-arm-gnueabihf@4.71.1':
     resolution: {integrity: sha512-b3Ac6ceH7MONNLygO0hFACEfm+t4hfquu3Qo9i+Bq34l0Gg1zffBdcut639wx4UhISLnzr+wAN3BmmsWSJcYXw==}
+    cpu: [arm]
+    os: [linux]
+
+  '@rollup/rollup-linux-arm-gnueabihf@5.0.4':
+    resolution: {integrity: sha512-isX3HUZw14kFA2JZhZLdU32jtzmdNaVapgPA0WuvdF9ZLU3Xi/kZLw1WUW8WPxczOlqzU/Ip88wP7/1/O+Yuvg==}
     cpu: [arm]
     os: [linux]
 
@@ -3274,8 +3314,18 @@ packages:
     cpu: [arm]
     os: [linux]
 
+  '@rollup/rollup-linux-arm-musleabihf@5.0.4':
+    resolution: {integrity: sha512-AW73lYQrdQ1MhvTCJrOHz7SZXFGUp2xT3ZwFBtsEk0SQefESYi9SUI9FYb7HPB0Bftef6xcAtjdd3RhQfW+H2Q==}
+    cpu: [arm]
+    os: [linux]
+
   '@rollup/rollup-linux-arm64-gnu@4.71.1':
     resolution: {integrity: sha512-6Iwen4xKerrzWHUwwyxIERx8YiPce3KXD0buLNrhyx+ErEFBXS7B/c3sMA5q6C2LBy+Qh3G7SgN7wbWgN5QiOQ==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@rollup/rollup-linux-arm64-gnu@5.0.4':
+    resolution: {integrity: sha512-Q6gcQZ4SItgl1o6f41wUJc+72/mTearpgeIpZoazH+MRL1c2TwqTl6fVjSYI2+fp/lA8LfpZzu3J9bAC4G+mGw==}
     cpu: [arm64]
     os: [linux]
 
@@ -3284,8 +3334,18 @@ packages:
     cpu: [arm64]
     os: [linux]
 
+  '@rollup/rollup-linux-arm64-musl@5.0.4':
+    resolution: {integrity: sha512-iQ5LCvJP2MvNwcnVq1Nfs/D1A6xfeLzvCiRAJS7KnwDAKy853MjaVx53Qc0d7TGQbQ+Qm+YcYf7IfBdxz/M0SA==}
+    cpu: [arm64]
+    os: [linux]
+
   '@rollup/rollup-linux-loong64-gnu@4.71.1':
     resolution: {integrity: sha512-uJxkfNn9TprNzxdvn1E/0oaYzpAkeu9EfIGK6wsAiZj13Xc0neV3/pyBfGkXfF/Ay+le7qBjfhSMVk/V15X9Xw==}
+    cpu: [loong64]
+    os: [linux]
+
+  '@rollup/rollup-linux-loong64-gnu@5.0.4':
+    resolution: {integrity: sha512-3JP3qsDYY/tr8lPAN8PVDj/v2sUwkmPjk/nScWfWQq2ZMkbPAmfpAPjsFmWGaZZ7HT0UzNRPigQDlt/Q+mRgiQ==}
     cpu: [loong64]
     os: [linux]
 
@@ -3294,8 +3354,18 @@ packages:
     cpu: [loong64]
     os: [linux]
 
+  '@rollup/rollup-linux-loong64-musl@5.0.4':
+    resolution: {integrity: sha512-2M4Pd2jE8u8gCyfpNF2GyIdf2Z3KtxhPMHhroElZ4LD23u4frMv/G8UYsmxX2RPb5totVncMXdu47ks8rM/iCg==}
+    cpu: [loong64]
+    os: [linux]
+
   '@rollup/rollup-linux-ppc64-gnu@4.71.1':
     resolution: {integrity: sha512-b8RrQWKF917qd6tiViqEiIJcEEKHKEoHhaErAwgCdyifYRmAZLG/FWyYGyTas0h6Q1lrU1OuSXqQLL1AzY544g==}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@rollup/rollup-linux-ppc64-gnu@5.0.4':
+    resolution: {integrity: sha512-2DiEBrGxQWVCuxTMe7vkhFJOcC6/6cIszAzoDCDA4GnMZLWiSk6jedh1XyL1S4XYXUUfPkeQz2xKjy1Ry2fD4A==}
     cpu: [ppc64]
     os: [linux]
 
@@ -3304,8 +3374,18 @@ packages:
     cpu: [ppc64]
     os: [linux]
 
+  '@rollup/rollup-linux-ppc64-musl@5.0.4':
+    resolution: {integrity: sha512-+5QfPai6U8WTBpS5BzVUhJ9IVRDyLmI94sQAGV2gcb+UouCw2ehgE+pVbB1q9CPNpJomTYIfUxS+ZK7p167+pg==}
+    cpu: [ppc64]
+    os: [linux]
+
   '@rollup/rollup-linux-riscv64-gnu@4.71.1':
     resolution: {integrity: sha512-LehnrnI6x2L3afZPZltECU5TBDLR8SDqJ9HcgC2C9dsdDUZsaQUhcMiihSt0c13NLSmhStgA7ENT/jn1nMG8Kw==}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@rollup/rollup-linux-riscv64-gnu@5.0.4':
+    resolution: {integrity: sha512-MzsTqFKWWNtrk3ZmCAfI0bNbttfex+iVYBDP7ubeDTtgms+P27anXZ/2C3jC5M1wuQanO9N+baHX2qU3rRzeww==}
     cpu: [riscv64]
     os: [linux]
 
@@ -3314,8 +3394,18 @@ packages:
     cpu: [riscv64]
     os: [linux]
 
+  '@rollup/rollup-linux-riscv64-musl@5.0.4':
+    resolution: {integrity: sha512-GWXO31OWgv/BWSN0vRgXBRS+8DHqcT37+FWxHWMWQtcpwHwbSOvVMP0tvKF1pFMyksIFhXDQzz+m+W7FBjnqrA==}
+    cpu: [riscv64]
+    os: [linux]
+
   '@rollup/rollup-linux-s390x-gnu@4.71.1':
     resolution: {integrity: sha512-HyuWTKxamkXkIsl3tubGd+lrxr3popiJ3v96hYBCHLPTbwGymjVD4d/TC5I6K61R9nxX74L92heFu0lub0s6uA==}
+    cpu: [s390x]
+    os: [linux]
+
+  '@rollup/rollup-linux-s390x-gnu@5.0.4':
+    resolution: {integrity: sha512-k6iyDvkFbT5cvSsIK60e3ptKdIvqdvt8yCMx3t2ruAsdAgHxUGkG9sGiA8EDvkACha8Ioeca03pwC0uYqLijXA==}
     cpu: [s390x]
     os: [linux]
 
@@ -3324,8 +3414,18 @@ packages:
     cpu: [x64]
     os: [linux]
 
+  '@rollup/rollup-linux-x64-gnu@5.0.4':
+    resolution: {integrity: sha512-/f+2cN4jT268l5ufKnoLAWQBWOqFUmAhz7FfNmIOp5PFC2cjlQ+8ZcldrYHq/M9LXTnLpZbM9JkYRlS1dibvNw==}
+    cpu: [x64]
+    os: [linux]
+
   '@rollup/rollup-linux-x64-musl@4.71.1':
     resolution: {integrity: sha512-XnU6zgMUGg/Wz17ByU7nvBv2ZZ+ckf4dbjlNHf6VoQGOq/B3/w27KOCE9tAHNdnmV79YnfNpxQc1f8bq34k3Ow==}
+    cpu: [x64]
+    os: [linux]
+
+  '@rollup/rollup-linux-x64-musl@5.0.4':
+    resolution: {integrity: sha512-krff9F4zf9PF1FTkb4suIkTY2p2IRh9pLmtsnZGLSLrwu595u847MSwPKySuoWOKtGV5qkoIeNnmqRf3+aK/Uw==}
     cpu: [x64]
     os: [linux]
 
@@ -3334,8 +3434,18 @@ packages:
     cpu: [x64]
     os: [openbsd]
 
+  '@rollup/rollup-openbsd-x64@5.0.4':
+    resolution: {integrity: sha512-cQfWN+UqDQ0XZJtpoouEhs6gH/SLGFZp5wmUXpDFtZK7HSIRrgDjK1JkxF08KWJi3bySDtk3DAzXxhLYnpqLzQ==}
+    cpu: [x64]
+    os: [openbsd]
+
   '@rollup/rollup-openharmony-arm64@4.71.1':
     resolution: {integrity: sha512-qOCv9tnXy1SMLkojF1h4hLTZB02CorS3mKzN+a7/q5g7iqZBdVTXzlDk/6yPzvJdaMmamRGLnc+O5kx9ulmcPQ==}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@rollup/rollup-openharmony-arm64@5.0.4':
+    resolution: {integrity: sha512-rW96nwPpHB+MhetuRLbgp4scmm5q8bBLduXFihK0B17QUlyZ8AxFgQ/SMCCHqUTJ3KxcFqUSI5EW/nOnKuHYrQ==}
     cpu: [arm64]
     os: [openharmony]
 
@@ -3344,8 +3454,18 @@ packages:
     cpu: [arm64]
     os: [win32]
 
+  '@rollup/rollup-win32-arm64-msvc@5.0.4':
+    resolution: {integrity: sha512-+cIKgEzrCcC6SWv4DJuo8s+Rel6eRsV2Gt2ID19bj033/ZEVAVsUzYCnFhrP4j58YAyjaLJbgeKjmaeORY7AJw==}
+    cpu: [arm64]
+    os: [win32]
+
   '@rollup/rollup-win32-ia32-msvc@4.71.1':
     resolution: {integrity: sha512-auU34+gvKT+xKM3Z82q3wpBgQwVsD+XGKt7A66tuLZ126vcmrEDHEKK8ml3OOTGai9bnuqcg8z2jngv9e9nSHw==}
+    cpu: [ia32]
+    os: [win32]
+
+  '@rollup/rollup-win32-ia32-msvc@5.0.4':
+    resolution: {integrity: sha512-mNAukqfFIuQVCRNseqw7O16VPDAfXk3VzoH7eiVNygdvfoqCHGqRp9+NThXIQ3Qp1IXLkTZRt7SLuYv1HKMUpg==}
     cpu: [ia32]
     os: [win32]
 
@@ -3354,8 +3474,18 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@rollup/rollup-win32-x64-gnu@5.0.4':
+    resolution: {integrity: sha512-OsCBG91jOUiwMvGFPaUBj37HEbMY1k7dq1/NakfIdlcmsAuBbg3m0YEQ+WRpEi8D0Z+ngnp1TIEXUsYjgr8jrw==}
+    cpu: [x64]
+    os: [win32]
+
   '@rollup/rollup-win32-x64-msvc@4.71.1':
     resolution: {integrity: sha512-YYcodNoko0rmfbnCZIy5m9TXIHNy1c5AxtQBANLZqvUQCVY5EmV4rZNQes15IIk/xJg9ISV0FVie4IzdWTOe8Q==}
+    cpu: [x64]
+    os: [win32]
+
+  '@rollup/rollup-win32-x64-msvc@5.0.4':
+    resolution: {integrity: sha512-Yd+4bgoWjmhtlCVXBW+Jx8WQkpMCpqD7aPbRlVkp3bZnvsQp9+ln/jK/YILQ9UglUX/2l5G48DeZH3lojJOYCw==}
     cpu: [x64]
     os: [win32]
 
@@ -4168,6 +4298,11 @@ packages:
 
   acorn@8.19.0:
     resolution: {integrity: sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -6863,6 +6998,11 @@ packages:
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
+  rollup@5.0.4:
+    resolution: {integrity: sha512-LvXM5v6wxHfo8G6b2Rc67UgXuieiTNE+8zafJlflFL1Eln4x3WsvyHSWgsiXfm6cBCgbG3z8paIVMxS0ejylPg==}
+    engines: {node: '>=22.22.0', npm: '>=10.9.3'}
+    hasBin: true
+
   router@2.2.0:
     resolution: {integrity: sha512-nLTrUKm2UyiL7rlhapu/Zl45FwNgkZGaCpZbIHajDYgwlJCOzLSk+cIPAnsEqV955GjILJnKbdQC1nVPz+gAYQ==}
     engines: {node: '>= 18'}
@@ -7977,8 +8117,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@7.5.14:
-    resolution: {integrity: sha512-u9Oi2nQ8SZnTUAf6spLLKF5TyqoG3Nbbrd4ai6Sjo4P24bycDewhQqtNMIg4bFpnpH/TD4qk4IuAVhT0HIIqug==}
+  ws@7.5.16:
+    resolution: {integrity: sha512-8CbXTtQSYrAg8TnuSFQ6ZDRN/hNd5hgzFIaB5M+qintUkMQdDJZ0tfKFUP7J4ZMpv4QKhSohzr+DJvxOJx75PQ==}
     engines: {node: '>=8.3.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -10724,21 +10864,21 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.2': {}
 
-  '@rollup/plugin-babel@7.2.1(@babel/core@8.1.8)(@types/babel__core@7.20.5)(rollup@4.71.1)':
+  '@rollup/plugin-babel@7.2.1(@babel/core@8.1.8)(@types/babel__core@7.20.5)(rollup@5.0.4)':
     dependencies:
       '@babel/core': 8.1.8
       '@babel/helper-module-imports': 7.29.17
-      '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
+      '@rollup/pluginutils': 5.6.1(rollup@5.0.4)
       workerpool: 9.3.4
     optionalDependencies:
       '@types/babel__core': 7.20.5
-      rollup: 4.71.1
+      rollup: 5.0.4
     transitivePeerDependencies:
       - supports-color
 
-  '@rollup/plugin-commonjs@29.1.2(rollup@4.71.1)':
+  '@rollup/plugin-commonjs@29.1.2(rollup@5.0.4)':
     dependencies:
-      '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
+      '@rollup/pluginutils': 5.6.1(rollup@5.0.4)
       commondir: 1.0.1
       estree-walker: 2.0.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -10746,113 +10886,191 @@ snapshots:
       magic-string: 0.30.21
       picomatch: 4.0.7
     optionalDependencies:
-      rollup: 4.71.1
+      rollup: 5.0.4
 
-  '@rollup/plugin-html@2.1.0(rollup@4.71.1)':
+  '@rollup/plugin-html@2.1.0(rollup@5.0.4)':
     optionalDependencies:
-      rollup: 4.71.1
+      rollup: 5.0.4
 
-  '@rollup/plugin-node-resolve@16.1.0(rollup@4.71.1)':
+  '@rollup/plugin-node-resolve@16.1.0(rollup@5.0.4)':
     dependencies:
-      '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
+      '@rollup/pluginutils': 5.6.1(rollup@5.0.4)
       '@types/resolve': 1.20.2
       deepmerge: 4.3.1
       is-module: 1.0.0
       resolve: 1.22.12
     optionalDependencies:
-      rollup: 4.71.1
+      rollup: 5.0.4
 
-  '@rollup/plugin-replace@6.1.0(rollup@4.71.1)':
+  '@rollup/plugin-replace@6.1.0(rollup@5.0.4)':
     dependencies:
-      '@rollup/pluginutils': 5.6.1(rollup@4.71.1)
+      '@rollup/pluginutils': 5.6.1(rollup@5.0.4)
       magic-string: 0.30.21
     optionalDependencies:
-      rollup: 4.71.1
+      rollup: 5.0.4
 
-  '@rollup/pluginutils@5.6.1(rollup@4.71.1)':
+  '@rollup/pluginutils@5.6.1(rollup@5.0.4)':
     dependencies:
       '@types/estree': 1.0.9
       estree-walker: 2.0.2
       picomatch: 4.0.7
     optionalDependencies:
-      rollup: 4.71.1
+      rollup: 5.0.4
 
   '@rollup/rollup-android-arm-eabi@4.71.1':
+    optional: true
+
+  '@rollup/rollup-android-arm-eabi@5.0.4':
     optional: true
 
   '@rollup/rollup-android-arm64@4.71.1':
     optional: true
 
+  '@rollup/rollup-android-arm64@5.0.4':
+    optional: true
+
   '@rollup/rollup-android-x64@4.71.1':
+    optional: true
+
+  '@rollup/rollup-android-x64@5.0.4':
     optional: true
 
   '@rollup/rollup-darwin-arm64@4.71.1':
     optional: true
 
+  '@rollup/rollup-darwin-arm64@5.0.4':
+    optional: true
+
   '@rollup/rollup-darwin-x64@4.71.1':
+    optional: true
+
+  '@rollup/rollup-darwin-x64@5.0.4':
     optional: true
 
   '@rollup/rollup-freebsd-arm64@4.71.1':
     optional: true
 
+  '@rollup/rollup-freebsd-arm64@5.0.4':
+    optional: true
+
   '@rollup/rollup-freebsd-x64@4.71.1':
+    optional: true
+
+  '@rollup/rollup-freebsd-x64@5.0.4':
     optional: true
 
   '@rollup/rollup-linux-arm-gnueabihf@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-arm-gnueabihf@5.0.4':
+    optional: true
+
   '@rollup/rollup-linux-arm-musleabihf@4.71.1':
+    optional: true
+
+  '@rollup/rollup-linux-arm-musleabihf@5.0.4':
     optional: true
 
   '@rollup/rollup-linux-arm64-gnu@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-arm64-gnu@5.0.4':
+    optional: true
+
   '@rollup/rollup-linux-arm64-musl@4.71.1':
+    optional: true
+
+  '@rollup/rollup-linux-arm64-musl@5.0.4':
     optional: true
 
   '@rollup/rollup-linux-loong64-gnu@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-loong64-gnu@5.0.4':
+    optional: true
+
   '@rollup/rollup-linux-loong64-musl@4.71.1':
+    optional: true
+
+  '@rollup/rollup-linux-loong64-musl@5.0.4':
     optional: true
 
   '@rollup/rollup-linux-ppc64-gnu@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-ppc64-gnu@5.0.4':
+    optional: true
+
   '@rollup/rollup-linux-ppc64-musl@4.71.1':
+    optional: true
+
+  '@rollup/rollup-linux-ppc64-musl@5.0.4':
     optional: true
 
   '@rollup/rollup-linux-riscv64-gnu@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-riscv64-gnu@5.0.4':
+    optional: true
+
   '@rollup/rollup-linux-riscv64-musl@4.71.1':
+    optional: true
+
+  '@rollup/rollup-linux-riscv64-musl@5.0.4':
     optional: true
 
   '@rollup/rollup-linux-s390x-gnu@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-s390x-gnu@5.0.4':
+    optional: true
+
   '@rollup/rollup-linux-x64-gnu@4.71.1':
+    optional: true
+
+  '@rollup/rollup-linux-x64-gnu@5.0.4':
     optional: true
 
   '@rollup/rollup-linux-x64-musl@4.71.1':
     optional: true
 
+  '@rollup/rollup-linux-x64-musl@5.0.4':
+    optional: true
+
   '@rollup/rollup-openbsd-x64@4.71.1':
+    optional: true
+
+  '@rollup/rollup-openbsd-x64@5.0.4':
     optional: true
 
   '@rollup/rollup-openharmony-arm64@4.71.1':
     optional: true
 
+  '@rollup/rollup-openharmony-arm64@5.0.4':
+    optional: true
+
   '@rollup/rollup-win32-arm64-msvc@4.71.1':
+    optional: true
+
+  '@rollup/rollup-win32-arm64-msvc@5.0.4':
     optional: true
 
   '@rollup/rollup-win32-ia32-msvc@4.71.1':
     optional: true
 
+  '@rollup/rollup-win32-ia32-msvc@5.0.4':
+    optional: true
+
   '@rollup/rollup-win32-x64-gnu@4.71.1':
     optional: true
 
+  '@rollup/rollup-win32-x64-gnu@5.0.4':
+    optional: true
+
   '@rollup/rollup-win32-x64-msvc@4.71.1':
+    optional: true
+
+  '@rollup/rollup-win32-x64-msvc@5.0.4':
     optional: true
 
   '@rsbuild/core@2.3.10(core-js@3.47.0)':
@@ -11059,14 +11277,14 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@tanstack/react-start-rsc@0.1.70(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@tanstack/react-start-rsc@0.1.70(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
       '@tanstack/react-router': 1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/router-core': 1.172.0
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-client-core': 1.170.40
       '@tanstack/start-fn-stubs': 1.162.0
-      '@tanstack/start-plugin-core': 1.173.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
+      '@tanstack/start-plugin-core': 1.173.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
       '@tanstack/start-storage-context': 1.167.42
       pathe: 2.0.3
       react: 19.3.1
@@ -11097,15 +11315,15 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@tanstack/react-start@1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@tanstack/react-start@1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
       '@tanstack/react-router': 1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-start-client': 1.168.46(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@tanstack/react-start-rsc': 0.1.70(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
+      '@tanstack/react-start-rsc': 0.1.70(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@types/react@19.3.4)(esbuild@0.28.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
       '@tanstack/react-start-server': 1.167.53(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-client-core': 1.170.40
-      '@tanstack/start-plugin-core': 1.173.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
+      '@tanstack/start-plugin-core': 1.173.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
       '@tanstack/start-server-core': 1.169.46
       pathe: 2.0.3
       react: 19.3.1
@@ -11156,7 +11374,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-plugin@1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@tanstack/router-plugin@1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
       '@babel/core': 7.29.17
       '@babel/template': 7.29.17
@@ -11165,7 +11383,7 @@ snapshots:
       '@tanstack/router-generator': 1.169.1
       '@tanstack/router-utils': 1.163.0
       chokidar: 5.0.0
-      unplugin: 3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
+      unplugin: 3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
       zod: 4.6.5
     optionalDependencies:
       '@rsbuild/core': 2.3.10(core-js@3.47.0)
@@ -11205,7 +11423,7 @@ snapshots:
 
   '@tanstack/start-fn-stubs@1.162.0': {}
 
-  '@tanstack/start-plugin-core@1.173.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@tanstack/start-plugin-core@1.173.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@babel/core': 7.29.17
@@ -11213,7 +11431,7 @@ snapshots:
       '@jridgewell/remapping': 2.3.5
       '@tanstack/router-core': 1.172.0
       '@tanstack/router-generator': 1.169.1
-      '@tanstack/router-plugin': 1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
+      '@tanstack/router-plugin': 1.170.1(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(@tanstack/react-router@1.171.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite-plugin-solid@2.11.17(solid-js@1.9.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35))
       '@tanstack/router-utils': 1.163.0
       '@tanstack/start-server-core': 1.169.46
       exsolve: 1.3.1
@@ -11810,12 +12028,15 @@ snapshots:
 
   acorn-walk@8.3.5:
     dependencies:
-      acorn: 8.19.0
+      acorn: 8.19.2
     optional: true
 
   acorn@8.18.0: {}
 
   acorn@8.19.0: {}
+
+  acorn@8.19.2:
+    optional: true
 
   aggregate-error@3.1.0:
     dependencies:
@@ -14875,6 +15096,35 @@ snapshots:
       '@rollup/rollup-win32-x64-msvc': 4.71.1
       fsevents: 2.3.3
 
+  rollup@5.0.4:
+    optionalDependencies:
+      '@rollup/rollup-android-arm-eabi': 5.0.4
+      '@rollup/rollup-android-arm64': 5.0.4
+      '@rollup/rollup-android-x64': 5.0.4
+      '@rollup/rollup-darwin-arm64': 5.0.4
+      '@rollup/rollup-darwin-x64': 5.0.4
+      '@rollup/rollup-freebsd-arm64': 5.0.4
+      '@rollup/rollup-freebsd-x64': 5.0.4
+      '@rollup/rollup-linux-arm-gnueabihf': 5.0.4
+      '@rollup/rollup-linux-arm-musleabihf': 5.0.4
+      '@rollup/rollup-linux-arm64-gnu': 5.0.4
+      '@rollup/rollup-linux-arm64-musl': 5.0.4
+      '@rollup/rollup-linux-loong64-gnu': 5.0.4
+      '@rollup/rollup-linux-loong64-musl': 5.0.4
+      '@rollup/rollup-linux-ppc64-gnu': 5.0.4
+      '@rollup/rollup-linux-ppc64-musl': 5.0.4
+      '@rollup/rollup-linux-riscv64-gnu': 5.0.4
+      '@rollup/rollup-linux-riscv64-musl': 5.0.4
+      '@rollup/rollup-linux-s390x-gnu': 5.0.4
+      '@rollup/rollup-linux-x64-gnu': 5.0.4
+      '@rollup/rollup-linux-x64-musl': 5.0.4
+      '@rollup/rollup-openbsd-x64': 5.0.4
+      '@rollup/rollup-openharmony-arm64': 5.0.4
+      '@rollup/rollup-win32-arm64-msvc': 5.0.4
+      '@rollup/rollup-win32-ia32-msvc': 5.0.4
+      '@rollup/rollup-win32-x64-gnu': 5.0.4
+      '@rollup/rollup-win32-x64-msvc': 5.0.4
+
   router@2.2.0:
     dependencies:
       debug: 4.4.3
@@ -15613,7 +15863,7 @@ snapshots:
 
   unpipe@1.0.0: {}
 
-  unplugin@3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.27.7)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.27.7)(lightningcss@1.33.0)(postcss@8.5.35)):
+  unplugin@3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.27.7)(rolldown@1.5.1)(rollup@5.0.4)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.27.7)(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.2
@@ -15625,11 +15875,11 @@ snapshots:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
       esbuild: 0.27.7
       rolldown: 1.5.1
-      rollup: 4.71.1
+      rollup: 5.0.4
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.27.7)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       webpack: 5.113.0(esbuild@0.27.7)(lightningcss@1.33.0)(postcss@8.5.35)
 
-  unplugin@3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)):
+  unplugin@3.8.0(@farmfe/core@2.0.2(@types/node@26.6.12)(lightningcss@1.33.0)(terser@5.51.2))(@rsbuild/core@2.3.10(core-js@3.47.0))(@rspack/core@2.3.7(@swc/helpers@0.5.24))(esbuild@0.28.2)(rolldown@1.5.1)(rollup@5.0.4)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.1.2
@@ -15641,7 +15891,7 @@ snapshots:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
       esbuild: 0.28.2
       rolldown: 1.5.1
-      rollup: 4.71.1
+      rollup: 5.0.4
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       webpack: 5.113.0(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.35)
 
@@ -15926,7 +16176,7 @@ snapshots:
   webpack-bundle-analyzer@4.10.2:
     dependencies:
       '@discoveryjs/json-ext': 0.5.7
-      acorn: 8.19.0
+      acorn: 8.19.2
       acorn-walk: 8.3.5
       commander: 7.2.0
       debounce: 1.2.1
@@ -15936,7 +16186,7 @@ snapshots:
       opener: 1.5.2
       picocolors: 1.1.1
       sirv: 2.0.4
-      ws: 7.5.14
+      ws: 7.5.16
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -16162,7 +16412,7 @@ snapshots:
 
   ws@7.5.11: {}
 
-  ws@7.5.14:
+  ws@7.5.16:
     optional: true
 
   ws@8.21.0: {}
