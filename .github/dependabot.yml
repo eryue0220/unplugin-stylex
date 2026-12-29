@@ -56,6 +56,10 @@ updates:
         patterns:
           - "astro"
           - "@astrojs/*"
+      solid:
+        patterns:
+          - "solid-js"
+          - "@solidjs/*"
       rspack:
         patterns:
           - "@rspack/*"

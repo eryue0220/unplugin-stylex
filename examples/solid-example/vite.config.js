@@ -1,6 +1,6 @@
+import solid from '@solidjs/vite-plugin'
 import stylexVitePlugin from 'unplugin-stylex/vite'
 import { defineConfig } from 'vite'
-import solid from 'vite-plugin-solid'
 
 export default defineConfig({
   build: {
