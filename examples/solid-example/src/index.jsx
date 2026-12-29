@@ -1,5 +1,5 @@
+import { render } from '@solidjs/web'
 import * as stylex from '@stylexjs/stylex'
-import { render } from 'solid-js/web'
 
 const styles = stylex.create({
   main: {
