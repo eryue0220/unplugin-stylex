@@ -22,7 +22,7 @@
     "@types/react-dom": "^19.3.0",
     "typescript": "^7.1.2",
     "unplugin-stylex": "workspace:*",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vite-tsconfig-paths": "^6.1.1"
   }
 }
