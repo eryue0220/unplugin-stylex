@@ -520,10 +520,10 @@ importers:
         version: 5.113.0(esbuild@0.27.7)(lightningcss@1.33.0)(postcss@8.5.35)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ^7.3.3
-        version: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.0)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.1)(webpack@5.113.0)
       webpack-dev-server:
-        specifier: ^6.4.0
-        version: 6.4.0(webpack-cli@7.3.3)(webpack@5.113.0)
+        specifier: ^6.4.1
+        version: 6.4.1(webpack-cli@7.3.3)(webpack@5.113.0)
 
 packages:
 
@@ -7969,8 +7969,8 @@ packages:
       webpack:
         optional: true
 
-  webpack-dev-server@6.4.0:
-    resolution: {integrity: sha512-UEaFXSrSUEhWuAxYGTKOQmnuKaZzqP1VHGd7ke7gO2XRdu6CVcl1CxWyGom/E70GCwtNuEOtPkMaAjiTx9wRnw==}
+  webpack-dev-server@6.4.1:
+    resolution: {integrity: sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -16080,7 +16080,7 @@ snapshots:
       - utf-8-validate
     optional: true
 
-  webpack-cli@7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.0)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.1)(webpack@5.113.0):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
@@ -16094,7 +16094,7 @@ snapshots:
       json5: 2.2.3
       toml: 3.0.0
       webpack-bundle-analyzer: 4.10.2
-      webpack-dev-server: 6.4.0(webpack-cli@7.3.3)(webpack@5.113.0)
+      webpack-dev-server: 6.4.1(webpack-cli@7.3.3)(webpack@5.113.0)
 
   webpack-dev-middleware@8.8.0(webpack@5.113.0):
     dependencies:
@@ -16108,7 +16108,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.4.0(webpack-cli@7.3.3)(webpack@5.113.0):
+  webpack-dev-server@6.4.1(webpack-cli@7.3.3)(webpack@5.113.0):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -16132,7 +16132,7 @@ snapshots:
       ws: 8.23.3
     optionalDependencies:
       webpack: 5.113.0(esbuild@0.27.7)(lightningcss@1.33.0)(postcss@8.5.35)(webpack-cli@7.3.3)
-      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.0)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.1)(webpack@5.113.0)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -16204,7 +16204,7 @@ snapshots:
       watchpack: 2.8.0
       webpack-sources: 3.8.0
     optionalDependencies:
-      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.0)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@4.3.1)(json5@2.2.3)(toml@3.0.0)(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.4.1)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
