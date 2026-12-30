@@ -14,6 +14,6 @@
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
     "unplugin-stylex": "workspace:*",
-    "vite": "^8.4.4"
+    "vite": "^8.4.6"
   }
 }
